@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <!-- 鲸鱼轮廓（深蓝色，简约几何）-->
+  <path
+    d="M10 55 Q20 30 50 28 Q75 26 88 42 Q92 50 88 58 Q80 70 60 72 Q50 73 40 68 L30 75 L35 62 Q20 65 10 55 Z"
+    fill="#0a1628"
+  />
+
+  <!-- 鲸鱼经脉/骨骼线（电蓝色细线，模拟内部经络）-->
+  <!-- 脊椎主线 -->
+  <path d="M22 52 Q45 42 80 50" stroke="#409eff" stroke-width="1.2" stroke-linecap="round" fill="none" opacity="0.9"/>
+  <!-- 上肋骨 -->
+  <path d="M38 44 L34 52" stroke="#409eff" stroke-width="0.9" stroke-linecap="round" fill="none" opacity="0.85"/>
+  <path d="M52 41 L48 51" stroke="#409eff" stroke-width="0.9" stroke-linecap="round" fill="none" opacity="0.85"/>
+  <path d="M65 42 L62 52" stroke="#409eff" stroke-width="0.9" stroke-linecap="round" fill="none" opacity="0.85"/>
+  <!-- 下肋骨 -->
+  <path d="M38 58 L34 53" stroke="#409eff" stroke-width="0.9" stroke-linecap="round" fill="none" opacity="0.7"/>
+  <path d="M52 59 L48 53" stroke="#409eff" stroke-width="0.9" stroke-linecap="round" fill="none" opacity="0.7"/>
+  <path d="M65 58 L62 53" stroke="#409eff" stroke-width="0.9" stroke-linecap="round" fill="none" opacity="0.7"/>
+  <!-- 节点（神经节点，像电路焊点）-->
+  <circle cx="38" cy="50" r="1.5" fill="#409eff" opacity="0.9"/>
+  <circle cx="52" cy="47" r="1.5" fill="#409eff" opacity="0.9"/>
+  <circle cx="65" cy="49" r="1.5" fill="#409eff" opacity="0.9"/>
+  <!-- 鱼眼（亮蓝点）-->
+  <circle cx="76" cy="47" r="2.5" fill="#409eff"/>
+  <circle cx="76" cy="47" r="1" fill="#fff"/>
+</svg>
